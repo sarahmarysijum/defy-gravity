@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZERO-G | Future Web Experience</title>
+    <meta name="description" content="A futuristic anti-gravity theme web experience.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Stars Background Layer -->
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">ZERO-G</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-btn glow-btn">Launch</button>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="glitch-text" data-text="DEFY GRAVITY">DEFY GRAVITY</h1>
+                <p class="subtitle fade-in">Experience the future of the web. Floating interfaces, cosmic aesthetics, and smooth glassmorphism.</p>
+                <div class="cta-group fade-in delay-1">
+                    <a href="#explore" class="btn primary-btn glow-btn">Explore Now</a>
+                    <a href="#learn" class="btn secondary-btn glass-btn">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- Floating Decorative Elements -->
+            <div class="hero-graphics">
+                <div class="shape shape-1 parallax-el" data-speed="0.05"></div>
+                <div class="shape shape-2 parallax-el" data-speed="-0.03"></div>
+                <div class="shape shape-3 parallax-el" data-speed="0.08"></div>
+                <div class="glow-orb parallax-el" data-speed="0.02"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container section-header fade-in">
+                <h2>The Void</h2>
+                <div class="gradient-line"></div>
+                <p>A minimalist dimension where content breathes and elements levitate effortlessly in the digital vacuum.</p>
+            </div>
+            
+            <div class="container about-grid">
+                <div class="glass-card float-slow fade-in">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                    </div>
+                    <h3>Anti-Gravity UI</h3>
+                    <p>Interfaces detached from traditional grid constraints, creating a sense of boundless space and flow.</p>
+                </div>
+                
+                <div class="glass-card float-med fade-in delay-1">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h4l3-9 5 18 3-9h5"></path></svg>
+                    </div>
+                    <h3>Fluid Dynamics</h3>
+                    <p>Smooth micro-interactions and continuous hovering animations that bring the layout to life natively.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container section-header fade-in">
+                <h2>Core Mechanisms</h2>
+                <div class="gradient-line"></div>
+            </div>
+            
+            <div class="container feature-blocks">
+                <div class="feature-block glass-panel fade-in slide-up">
+                    <div class="feature-content">
+                        <h3>Neon Synthesis</h3>
+                        <p>Vibrant gradients merging purple, cyan, and deep blue to form a luminescent cosmic atmosphere.</p>
+                    </div>
+                    <div class="feature-visual neon-box"></div>
+                </div>
+
+                <div class="feature-block glass-panel fade-in slide-up delay-1 reverse">
+                    <div class="feature-content">
+                        <h3>Glassmorphism</h3>
+                        <p>Frosted, translucent layers that provide depth and hierarchy without breaking the space continuum.</p>
+                    </div>
+                    <div class="feature-visual glass-box"></div>
+                </div>
+                
+                <div class="feature-block glass-panel fade-in slide-up delay-2">
+                    <div class="feature-content">
+                        <h3>Parallax Shift</h3>
+                        <p>Dynamic perspective changes as UI elements react independently to movement and scrolling.</p>
+                    </div>
+                    <div class="feature-visual parallax-box"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery / Showcase -->
+        <section id="gallery" class="gallery">
+            <div class="container section-header fade-in">
+                <h2>Stellar Showcase</h2>
+                <div class="gradient-line"></div>
+            </div>
+            
+            <div class="gallery-grid container">
+                <div class="gallery-item glass-card hover-zoom fade-in">
+                    <div class="lazy-image placeholder bg-gradient-1"></div>
+                    <div class="item-overlay">
+                        <span>Nebula Alpha</span>
+                    </div>
+                </div>
+                <div class="gallery-item glass-card hover-zoom fade-in delay-1">
+                    <div class="lazy-image placeholder bg-gradient-2"></div>
+                    <div class="item-overlay">
+                        <span>Cosmic Ray</span>
+                    </div>
+                </div>
+                <div class="gallery-item glass-card hover-zoom fade-in delay-2">
+                    <div class="lazy-image placeholder bg-gradient-3"></div>
+                    <div class="item-overlay">
+                        <span>Void Sector</span>
+                    </div>
+                </div>
+                <div class="gallery-item glass-card hover-zoom fade-in">
+                    <div class="lazy-image placeholder bg-gradient-4"></div>
+                    <div class="item-overlay">
+                        <span>Dark Matter</span>
+                    </div>
+                </div>
+                <!-- Spanning item -->
+                <div class="gallery-item glass-card hover-zoom span-2 fade-in delay-1">
+                    <div class="lazy-image placeholder bg-gradient-5"></div>
+                    <div class="item-overlay">
+                        <span>Event Horizon</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container section-header fade-in">
+                <h2>Initiate Protocol</h2>
+                <div class="gradient-line"></div>
+            </div>
+            
+            <div class="container contact-wrapper">
+                <div class="contact-info glass-card fade-in">
+                    <h3>Transmission Array</h3>
+                    <p>Establish a secure link with our orbital station to discuss your next visionary project.</p>
+                    <div class="contact-details">
+                        <p><span>FREQ:</span> 144.02 MHz</p>
+                        <p><span>LOC:</span> LEO Station Alpha</p>
+                        <p><span>NET:</span> zero-g@future.net</p>
+                    </div>
+                </div>
+                
+                <form class="glass-form fade-in delay-1" id="contactForm">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Identifier</label>
+                        <div class="input-glow"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Signal Route (Email)</label>
+                        <div class="input-glow"></div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <textarea id="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Data Payload</label>
+                        <div class="input-glow"></div>
+                    </div>
+                    
+                    <button type="submit" class="glow-btn submit-btn float-btn">
+                        <span>Transmit</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-footer">
+        <div class="container footer-content">
+            <div class="logo">ZERO-G</div>
+            <p>&copy; 2026 Space Web Systems. Operating in Zero Gravity.</p>
+            <div class="social-links">
+                <a href="#" class="glow-text">X</a>
+                <a href="#" class="glow-text">GH</a>
+                <a href="#" class="glow-text">LI</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
